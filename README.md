@@ -78,7 +78,7 @@ The patient data come from the public **Burdenko-GBM-Progression** collection of
 | | Path A (07) | Path B (08) |
 |---|---|---|
 | Loss | MSE on FMF | MSE on FMF + 0.3 × MSE on pO₂ in the anchor tissues (CSF, bone, gray and white matter) |
-| Output | sigmoid scaled to [FMF_LOWER, 1], default 0.5 | analytical layer: C_ss = C_cap − mR²/(8D), C_dep = max(0, C_ss − κ(ṙ)·g·D), with κ(ṙ) = [1 + 4D·D / (ṙ·R²)]⁻¹, FMF = OER(C_dep)/OER(C_ss); the dose rate is not used |
+| Output | sigmoid scaled to [FMF_LOWER, 1], default 0.5 | analytical layer: C_ss = C_cap − mR²/(8D), C_dep = max(0, C_ss − κ(ṙ)·g·D), with κ(ṙ) = [1 + 4D·D / (ṙ·R²)]⁻¹, FMF = OER(C_dep)/OER(C_ss);|
 | Latent ranges | – | pO₂ 0–60 mmHg, spacing 50–600 µm, m 0.5–30 µM s⁻¹ |
 | Optimizer | Adam, learning rate 1e-4, halved after 7 epochs without improvement | Adam, learning rate 1e-4, halved after 7 epochs without improvement |
 | Epochs and early stopping | up to 70, patience 14 | up to 80, patience 15 |
