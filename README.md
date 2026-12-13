@@ -1,4 +1,3 @@
-
 # FLASHNet-Surrogate
 
 Code for the manuscript **"Fast voxel-wise prediction of the FLASH sparing effect from CT: a deep learning surrogate for the oxygen-depletion model"** (Physics in Medicine & Biology, under review).
